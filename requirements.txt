@@ -1,0 +1,7 @@
+# Minimal requirements for the mental health app
+
+# Tkinter is part of the Python standard library on Windows and macOS
+# No external packages required for core functionality
+Pillow>=9.0.0  # optional: for saving screenshots
+matplotlib>=3.0.0  # optional: for mood charts
+requests>=2.0.0  # optional: for external AI integration (OPENAI_API_KEY required)
